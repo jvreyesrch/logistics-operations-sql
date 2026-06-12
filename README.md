@@ -1,5 +1,6 @@
 # Logistics Network & Asset Resilience Audit
 **Tech Stack:** SQL Server (SSMS), Advanced T-SQL, Window Functions
+**Dataset** : https://www.kaggle.com/datasets/yogape/logistics-operations-database
 
 ## 📌 Project Overview
 In a multi-state logistics network, operational disruptions directly hit the bottom line. This project conducts a comprehensive operational audit of a highly normalized, 14-table logistics database. The goal is to isolate systemic failures, catch data quality leaks, identify facility bottlenecks, and track driver performance drift over time to protect service level agreements (SLAs).
